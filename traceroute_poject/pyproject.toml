@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceroute-cli"
+version = "0.1.0"
+dependencies = [
+    "scapy",
+]
+
+[project.scripts]
+traceroute = "traceroute:main"
